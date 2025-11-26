@@ -5,7 +5,7 @@ import 'package:proyectoappsmoviles2025/constants.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 
 class DetalleEvento extends StatelessWidget {
-  final Map<String, dynamic> evento;
+  final Map<String, dynamic> evento; //GUARDA Y ACCEDE A TODA LA INFROMACION DE EVENTO QUE SE SELECCIONE
 
   const DetalleEvento({super.key, required this.evento});
 
